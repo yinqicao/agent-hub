@@ -1,0 +1,1 @@
+"""Celery client adapter."""
